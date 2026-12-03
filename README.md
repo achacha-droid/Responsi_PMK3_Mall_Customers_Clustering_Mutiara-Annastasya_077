@@ -33,4 +33,4 @@ Evaluasi dilakukan menggunakan:
 
 ## File
 
-`Responsi_PMK3_Mall_Customers_Clustering.ipynb(1)` berisi kode program, visualisasi, hasil analisis, serta interpretasi hasil klasterisasi.
+`Responsi_PMK3_Mall_Customers_Clustering.ipynb` berisi kode program, visualisasi, hasil analisis, serta interpretasi hasil klasterisasi.
