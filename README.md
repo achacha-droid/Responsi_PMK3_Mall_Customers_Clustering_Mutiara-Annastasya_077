@@ -1,6 +1,6 @@
 # Responsi PMK 3 – Mall Customers Clustering
 
-Repository ini dibuat untuk memenuhi tugas Responsi/Ujian Akhir Semester mata kuliah Praktikum Matematika Komputasi 3, Program Studi S1 Matematika, Universitas Diponegoro.
+Repository ini dibuat untuk memenuhi tugas Responsi mata kuliah Praktikum Matematika Komputasi 3, Program Studi S1 Matematika, Universitas Diponegoro.
 
 ## Deskripsi Proyek
 
